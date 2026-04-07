@@ -118,20 +118,20 @@ const TESTIMONIALS = [
   {
     quote:
       "Végre egy hely, ahol nem csak levágnak, hanem gondolkodnak is a hajon.",
-    author: "Kovács Anna",
+    author: "Anonim",
     role: "Építész",
     initial: "KA",
   },
   {
     quote:
       "Precíz, nyugodt, nagyon professzionális. A forma 5 hét után is tart.",
-    author: "Tóth Gábor",
+    author: "Anonim",
     role: "Márka tanácsadó",
     initial: "TG",
   },
   {
     quote: "A balayage természetes lett, nem túl sok, nem túl kevés. Pont jó.",
-    author: "Nagy Zsófia",
+    author: "Anonim",
     role: "Modell",
     initial: "NZs",
   },
